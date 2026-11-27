@@ -1,0 +1,19 @@
+torch>=2.0
+torchvision
+numpy
+scipy
+Pillow
+tensorboard
+matplotlib
+opencv-python
+kornia
+scikit-learn
+timm
+openpyxl
+
+# Segment Anything (mask branch)
+# git clone https://github.com/facebookresearch/segment-anything.git
+# cd segment-anything && pip install -e .
+
+# Optional encoders
+# cellpose        # --encoder cellpose

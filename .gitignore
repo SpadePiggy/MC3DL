@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Generated outputs
+outputs/
+output/
+logs/
+out/
+pca_viz/
+eval_output/
+checkpoints/
